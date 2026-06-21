@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build:web",
+  "outputDirectory": "dist",
+  "installCommand": "npm install --legacy-peer-deps",
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/app/(.*)", "dest": "/app/index.html" },
+    { "src": "/dashboard(.*)", "dest": "/app/index.html" }
+  ]
+}

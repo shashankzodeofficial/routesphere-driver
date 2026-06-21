@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "RouteSphere Driver",
+    "slug": "routesphere-driver-preview",
+    "version": "0.1.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0D1117"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.routespheredriver.preview"
+    },
+    "android": {
+      "package": "com.routespheredriver.preview",
+      "adaptiveIcon": {
+        "backgroundColor": "#F5A623"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
